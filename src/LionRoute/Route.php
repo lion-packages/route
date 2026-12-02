@@ -337,7 +337,7 @@ class Route
             );
         } catch (RulesException $e) {
             self::$response->finish(
-                self::$response->custom(Status::RULE_ERROR, $e->getMessage(), $e->getCode(), $e->getData())
+                self::$response->custom(Status::RULE_ERROR, $e->getMessage(), $e->getCode(), $e->getResponseData())
             );
         }
     }
